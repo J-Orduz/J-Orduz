@@ -18,145 +18,39 @@ En búsqueda de retos profesionales que permitan compaginar mi etapa final de fo
 
 ### 📌 Lenguajes
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/javascript.png" width="46" height="46" alt="JavaScript" />
-      <br />
-      <sub><b>JavaScript</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/typescript.png" width="46" height="46" alt="TypeScript" />
-      <br />
-      <sub><b>TypeScript</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/python.png" width="46" height="46" alt="Python" />
-      <br />
-      <sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/java.png" width="46" height="46" alt="Java" />
-      <br />
-      <sub><b>Java</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/lenguajes.png" width="600" alt="JavaScript, TypeScript, Python, Java" />
+</div>
 
 ### ⚙️ Backend
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/springboot.png" width="46" height="46" alt="Spring Boot" />
-      <br />
-      <sub><b>Spring Boot</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/fastapi.png" width="46" height="46" alt="FastAPI" />
-      <br />
-      <sub><b>FastAPI</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/nestjs.png" width="46" height="46" alt="NestJS" />
-      <br />
-      <sub><b>NestJS</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/nodejs.png" width="46" height="46" alt="Node.js" />
-      <br />
-      <sub><b>Node.js</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/backend.png" width="600" alt="Spring Boot, FastAPI, NestJS, Node.js" />
+</div>
 
 ### 🎨 Frontend
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/react.png" width="46" height="46" alt="React" />
-      <br />
-      <sub><b>React</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/frontend.png" width="180" alt="React" />
+</div>
 
 ### 🗄️ Bases de datos
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/mysql.png" width="46" height="46" alt="MySQL" />
-      <br />
-      <sub><b>MySQL</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/postgresql.png" width="46" height="46" alt="PostgreSQL" />
-      <br />
-      <sub><b>PostgreSQL</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/mongodb.png" width="46" height="46" alt="MongoDB" />
-      <br />
-      <sub><b>MongoDB</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/supabase.png" width="46" height="46" alt="Supabase" />
-      <br />
-      <sub><b>Supabase</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/bases-datos.png" width="600" alt="MySQL, PostgreSQL, MongoDB, Supabase" />
+</div>
 
 ### ☁️ DevOps y nube
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/docker.png" width="46" height="46" alt="Docker" />
-      <br />
-      <sub><b>Docker</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/azure.png" width="46" height="46" alt="Azure" />
-      <br />
-      <sub><b>Azure</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/github-actions.png" width="46" height="46" alt="GitHub Actions" />
-      <br />
-      <sub><b>GitHub Actions</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/devops.png" width="460" alt="Docker, Azure, GitHub Actions" />
+</div>
 
 ### 🔧 Herramientas
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="./assets/logos/krakend.png" width="46" height="46" alt="KrakenD" />
-      <br />
-      <sub><b>KrakenD</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/vscode.png" width="46" height="46" alt="VS Code" />
-      <br />
-      <sub><b>VS Code</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/postman.png" width="46" height="46" alt="Postman" />
-      <br />
-      <sub><b>Postman</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="./assets/logos/git.png" width="46" height="46" alt="Git" />
-      <br />
-      <sub><b>Git</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/stack/herramientas.png" width="600" alt="KrakenD, VS Code, Postman, Git" />
+</div>
 
 ---
 
