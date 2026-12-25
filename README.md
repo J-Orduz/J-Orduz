@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header.png" width="100%" alt="Footer circuit banner" />
+</p>
+
 <div align="center">
   <img src="./assets/banner.jpeg" alt="Banner — J-Orduz" width="100%" />
 </div>
@@ -63,3 +67,8 @@ Estudiante de último semestre de Ingeniería de Sistemas con sólida base en l�
   <img width="49%" alt="Current and longest streak" src="https://streak-stats.demolab.com?user=J-Orduz&background=0d1b2a&border=164e63&stroke=164e63&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideLabels=e2e8f0&dates=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0" />
   <img width="49%" alt="Commits by time of day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=J-Orduz&bg_color=0d1b2a&title_color=4ade80&text_color=e2e8f0&icon_color=4ade80&border_color=164e63&utcOffset=-5" />
 </div>
+
+
+<p align="center">
+  <img src="./assets/footer.png" width="100%" alt="Footer circuit banner" />
+</p>
